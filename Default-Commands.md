@@ -20,8 +20,13 @@
 * edit - Allows to edit a command. 
 > !edit (command-name) (response)
 
-* giveaway - Starts a giveaway. !giveaway <time in seconds>
+* giveaway - Starts a giveaway. 
+ > !giveaway (time in seconds)
  > Use !join to enter giveaway.
+
+* Hydrate - Reminds streamer to drink water 
+ > Use !hydrate\
+ > REQUIREMENTS: Edit hydrate.json file with a specific time you want to be reminded (default is 30 mins).
 
 * redeem - Spend points to redeem stuff on stream.
 > !redeem (to get list of redeems) & !redeem item
