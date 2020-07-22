@@ -24,7 +24,7 @@
  > !giveaway (time in seconds)
  > Use !join to enter giveaway.
 
-* Hydrate - Reminds streamer to drink water 
+* hydrate - Reminds streamer to drink water 
  > Use !hydrate\
  > REQUIREMENTS: Edit hydrate.json file with a specific time you want to be reminded (default is 30 mins).
 
