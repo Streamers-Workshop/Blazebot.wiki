@@ -36,9 +36,9 @@
 > !time
 
 * Uptime - How long the streamer has been streaming for.
-> !uptime
-> Using OBS Studio, doesn't work with Streamlabs OBS (SLOBS).
-> OBS Websocket plugin installed: https://github.com/Palakis/obs-websocket/releases/download/4.8.0/obs-websocket-4.8.0-Windows-Installer.exe
+> !uptime\
+> Using OBS Studio, doesn't work with Streamlabs OBS (SLOBS).\
+> OBS Websocket plugin installed: https://github.com/Palakis/obs-websocket/releases/download/4.8.0/obs-websocket-4.8.0-Windows-Installer.exe\
 > OBS to be active in Services/obs.json
 
 * Urban Dictionary - Search UD for something. 
