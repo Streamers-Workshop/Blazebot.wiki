@@ -1,5 +1,5 @@
 * 8Ball - Ask a the 8ball a question
-> !8ball <Question>
+> !8ball (Question)
 
 * bot - Displays information about the bot developers & where to download.
 > !bot
@@ -8,17 +8,17 @@
 > !commands
 
 * create - Creates a new command. 
-> !create <command-name> <response>
+> !create (command-name) <response>
 
 * delete - Deletes a created command
-> !delete <command-name>
+> !delete (command-name)
 
 * discord - Outputs the streamers discord link. 
 > !discord
 > REQUIREMENTS: Edit discord.json file with your link.
 
 * edit - Allows to edit a command. 
-> !edit <command-name> <response>
+> !edit (command-name) (response)
 
 * giveaway - Starts a giveaway. !giveaway <time in seconds>
  > Use !join to enter giveaway.
@@ -27,10 +27,10 @@
 > !redeem (to get list of redeems) & !redeem item
 
 * say - have the bot repeat what you say.
-> !say <text>
+> !say (text)
 
 * Shout-out - Shoutout a streamer to have your community go follow them.
-> !so <streamer-name>
+> !so (streamer-name)
 
 * Time - Get the local time of the streamer.
 > !time
@@ -42,6 +42,6 @@
 > OBS to be active in Services/obs.json
 
 * Urban Dictionary - Search UD for something. 
-> !ud <word>
+> !ud (word)
 
 
