@@ -58,3 +58,13 @@ and switch them around.\
 `Chat: false,`\
 `Event: true,`\
 back to normal & restart the bot after testing.
+
+## FAQ
+### I don't want my scene to be named `----------------ALERTS---------------` , how do I change this?\
+Inside each plugin > alert-x folder you'll see a json alert-X.json (x = alert type. Follow, sub, etc).\
+Change the "scene" : "----------------ALERTS---------------" to the scene name you want. (make sure you only change what's between the double quotes "")\
+NOTE: MAKE SURE YOU MAKE THIS CHANGE TO ALL THE ALERT PLUGINS
+
+### I don't want my source to be named `FOLLOW` , `SUB` , etc. how do I change this?\
+Inside each plugin > alert-x folder you'll see a json alert-X.json (x = alert type. Follow, sub, etc).\
+Change the "source" : "FOLLOW" to the source name you want. (make sure you only change what's between the double quotes "")\
