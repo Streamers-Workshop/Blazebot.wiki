@@ -22,7 +22,7 @@ Download: https://github.com/Xaymar/obs-StreamFX/releases/download/0.8.3/streamf
 3. Make a scene called `----------------ALERTS---------------` (Recommended to just copy and paste this as the scene name)
 4. Make 4 Group sources inside the created scene & call them `FOLLOW` , `SUB` , `SPELL` , `JOINED`
 5. Inside each group, place sounds, gifs, webm's, text, etc.\
-![](https://i.imgur.com/SsxJ3en.png)\
+![](https://i.imgur.com/SsxJ3en.png)
 6. Turn off the visibility of the folder (make it invisible) by clicking the eye icon next to it.
 
 ## Getting the follower, sub,etc. person's username.
