@@ -5,7 +5,7 @@
 1. Open Trovobot folder and go to Services > OBS.
 2. Open obs.json (right click, edit) & change `"active" : true`.
 3. Make sure you have installed the websocket plugin for OBS.\
-INFO: https://obsproject.com/forum/resources/obs-websocket-remote-control-obs-studio-from-websockets.466/ \
+INFO: https://obsproject.com/forum/resources/obs-websocket-remote-control-obs-studio-from-websockets.466/\
 Download: https://github.com/Palakis/obs-websocket/releases/download/4.8.0/obs-websocket-4.8.0-Windows-Installer.exe
 
 4. When you start up the bot, you should see a windows notification to say Webcocket connection to OBS (Provided windows notifications aren't muted)\
