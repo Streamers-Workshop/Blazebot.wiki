@@ -14,7 +14,7 @@ Download: https://github.com/Palakis/obs-websocket/releases/download/4.8.0/obs-w
 ## Creating the Alert folders & Nested Scene.
 The best and easiest way to use Alert folders with Trovobot & OBS is to use nested scenes.
 To use nested scenes you will need to install the StreamFX plugin. \
-INFO: https://obsproject.com/forum/resources/streamfx-for-obs-studio.578\ 
+INFO: https://obsproject.com/forum/resources/streamfx-for-obs-studio.578 \
 Download: https://github.com/Xaymar/obs-StreamFX/releases/download/0.8.3/streamfx-windows2019-0.8.3.0-ee225959.exe
 
 1. Install StreamFX plugin for OBS.
