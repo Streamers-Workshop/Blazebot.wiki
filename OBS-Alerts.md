@@ -8,7 +8,7 @@
 INFO: https://obsproject.com/forum/resources/obs-websocket-remote-control-obs-studio-from-websockets.466/ 
 Download: https://github.com/Palakis/obs-websocket/releases/download/4.8.0/obs-websocket-4.8.0-Windows-Installer.exe
 
-4. When you start up the bot, you should see a windows notification to say Webcocket connection to OBS (Provided windows notifications aren't muted)
+4. When you start up the bot, you should see a windows notification to say Webcocket connection to OBS (Provided windows notifications aren't muted)\
 ![](https://i.imgur.com/68MpUz1.png)
 
 ## Creating the Alert folders & Nested Scene.
