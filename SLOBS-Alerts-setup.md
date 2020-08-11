@@ -2,10 +2,10 @@
 
 ## Connecting Trovobot to SLOBS
 
-1. Open Trovobot folder and go to Services > slobs.\
-2. Open slobs.json (right click, edit) & change `"active" : true`.\
+1. Open Trovobot folder and go to Services > slobs.
+2. Open slobs.json (right click, edit) & change `"active" : true`.
 3. Go to your slobs application > settings > remote control > click the QR code > click `show more` underneath, copy the `API Token`\
-4. Go back to slobs.json & paste the copied token between the `""` on the token line.\
+4. Go back to slobs.json & paste the copied token between the `""` on the token line.
 ![](https://i.imgur.com/f5Nei56.png)
 
 ## Creating the Alert folders in Slobs
