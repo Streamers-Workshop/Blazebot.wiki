@@ -8,7 +8,7 @@ All Processors must be structured as such.
 
 
 Base `Processor`.js File.
-`
+```
 const fs = require('fs');
 const path = require('path');
 const util = require('util');
@@ -26,6 +26,6 @@ module.exports = {
   deactivate() {}, // This will trigger when the bot is deactivated, use this to do cleanup for timers and the such.
   process(data, callback) {}, // callback(err, skip) || if skip == true this will not be processed as a command within the index.js for the bot.
 };
-`
+```
 
 This will increase with documentation as 2.0.0 becomes more available. 
