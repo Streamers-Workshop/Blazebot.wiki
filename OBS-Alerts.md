@@ -34,7 +34,7 @@ Download: https://github.com/Xaymar/obs-StreamFX/releases/download/0.8.3/streamf
 
 ## Changing the duration of alerts.
 1. Go to `plugins` > `alert-follow` > `alert-follow.json`
-2. Change the `"duration": 10` to how many seconds you want (Recommend 1 second longer than sound).
+2. Change the `"delay": 10` to how many seconds you want (Recommend 1 second longer than sound).
 
 ## Adding our alerts to other scenes.
 This is where we will use StreamFX
