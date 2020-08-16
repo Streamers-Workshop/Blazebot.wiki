@@ -25,7 +25,7 @@
 
 ## Changing the duration of alerts.
 1. Go to `plugins` > `alert-follow` > `alert-follow.json`
-2. Change the `"duration": 10` to how many seconds you want (Recommend 1 second longer than sound).
+2. Change the `"delay": 10` to how many seconds you want (Recommend 1 second longer than sound).
 
 ## Adding our alerts to other scenes.
 1. Right click & Copy the folder we created for our "alert".
