@@ -19,7 +19,7 @@ Download: https://github.com/Xaymar/obs-StreamFX/releases/download/0.8.3/streamf
 
 1. Install StreamFX plugin for OBS.
 2. Startup OBS
-3. Make a scene called `----------------ALERTS---------------` (Recommended to just copy and paste this as the scene name)
+3. Make a scene called `-ALERTS-` 
 4. Make 4 Group sources inside the created scene & call them `FOLLOW` , `SUB` , `SPELL` , `JOINED`
 5. Inside each group, place sounds, gifs, webm's, text, etc.\
 ![](https://i.imgur.com/SsxJ3en.png)
